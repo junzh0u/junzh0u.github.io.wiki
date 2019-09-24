@@ -1,1 +1,2 @@
 * [Woodworking Tips @ Youtube](https://www.youtube.com/playlist?list=PLeAJYU4zStzDu1ihNrRxzAY41D4aX_LqI)
+* [Starter Projects @ Youtube](https://www.youtube.com/playlist?list=PLeAJYU4zStzDRkrtFZJNrk5sScZRGFpOA)
